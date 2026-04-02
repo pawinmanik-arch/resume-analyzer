@@ -1,0 +1,18 @@
+Name: Kavya Reddy
+Email: kavya@gmail.com
+
+Summary:
+Experienced Data Scientist with strong background in analytics and ML.
+
+Skills:
+Python, Machine Learning, Deep Learning, SQL,
+Data Visualization, Power BI, Communication, Teamwork,
+Pandas, NumPy, TensorFlow
+
+Projects:
+- Built recommendation system
+- Developed predictive analytics models
+
+Experience:
+Data Scientist - 2 years
+Worked on business insights and ML pipelines
